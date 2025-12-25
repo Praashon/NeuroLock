@@ -1,0 +1,12 @@
+opencv-python
+mediapipe==0.10.5
+ultralytics
+numpy
+pycaw
+comtypes
+pygetwindow
+pyautogui
+customtkinter
+pillow
+pygame
+requests
